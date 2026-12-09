@@ -1,0 +1,8 @@
+== stripped: symtab=0 dynsym=0 size=1515680
+nfunc=1798 nfiles=246 pcln_off=0x55bb8
+recovered_funcs=1798
+FOUND main.secretFlag @ 0x499e40
+FOUND main.add @ 0x499e60
+FOUND main.main @ 0x499ec0
+== disasm at main.secretFlag(0x499e40): 32 insns
+GO_SYMBOL_RECOVER: PASS (stripped 无符号表仍恢复 1798 个函数名，secretFlag=0x499e40 反汇编 32 条)
